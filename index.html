@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>FIFA STORE</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <h1>FIFA STORE</h1>
+    <nav>
+        <a href="#juegos">Juegos</a>
+        <a href="#pagos">Pagos</a>
+        <a href="#carrito">Carrito</a>
+        <a href="#inicio">Inicio</a>
+    </nav>
+</header>
+
+<div id="usuarioBox"></div>
+
+<section class="hero">
+    <h2 class="titulo">Bienvenido a FIFA STORE</h2>
+    <p class="sub">Compra los mejores FIFA ⚽🔥</p>
+</section>
+
+<section id="juegos">
+<h2>Juegos</h2>
+
+<input type="text" id="buscador" placeholder="Buscar..." onkeyup="filtrar()">
+
+<div class="grid">
+
+<div class="card">
+<img src="fifa23.png">
+<h3>FIFA 23</h3>
+<div class="estrellas">⭐⭐⭐⭐☆</div>
+<p>$120.000</p>
+<button onclick="agregar('FIFA 23',120000)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="fifa22.png">
+<h3>FIFA 22</h3>
+<div class="estrellas">⭐⭐⭐⭐☆</div>
+<p>$100.000</p>
+<button onclick="agregar('FIFA 22',100000)">Agregar</button>
+</div>
+
+</div>
+</section>
+
+<section id="pagos">
+<h2>Métodos de Pago</h2>
+
+<div class="pagos">
+<div class="pago" onclick="abrirPago('tarjeta')">💳 Tarjeta</div>
+<div class="pago" onclick="abrirPago('nequi')">📱 Nequi</div>
+<div class="pago" onclick="abrirPago('transferencia')">🏦 Banco</div>
+</div>
+
+</section>
+
+<section id="carrito">
+<h2>Carrito</h2>
+<ul id="lista"></ul>
+<h3>Total: $<span id="total">0</span></h3>
+
+<button onclick="verResumen()">Resumen</button>
+<button class="comprar" onclick="comprar()">Comprar</button>
+
+</section>
+
+<section id="inicio">
+<h2>Sobre FIFA STORE</h2>
+
+<p>
+FIFA STORE es una tienda digital especializada en videojuegos de la saga FIFA, diseñada para ofrecer una experiencia moderna, rápida y confiable.
+<br><br>
+La plataforma cuenta con carrito de compras, métodos de pago funcionales y navegación sencilla para el usuario.
+<br><br>
+<strong>CEO:</strong> Alexander Valencia<br>
+<strong>Ayudantes:</strong> Samuel Valencia y Jairo Torres
+</p>
+
+</section>
+
+<div class="floating" onclick="irCarrito()">🛒</div>
+
+<div id="modal" class="modal">
+<div class="modal-content">
+<span onclick="cerrarModal()" class="cerrar">✖</span>
+<div id="contenidoModal"></div>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

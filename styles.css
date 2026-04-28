@@ -1,0 +1,160 @@
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg,#4da6ff,#b3e0ff);
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #4da6ff;
+    padding: 15px 30px;
+    color: white;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.titulo {
+    font-size: 50px;
+    animation: zoom 1s ease;
+}
+
+@keyframes zoom {
+    from {transform: scale(0.5); opacity:0;}
+    to {transform: scale(1); opacity:1;}
+}
+
+/* SECCIONES */
+section {
+    padding: 40px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    overflow: hidden;
+}
+
+/* IMÁGENES + ZOOM */
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.4s ease;
+}
+
+.card:hover img {
+    transform: scale(1.1);
+}
+
+/* BOTONES PRO */
+button {
+    background: linear-gradient(45deg,#4da6ff,#80ccff);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* BOTÓN COMPRAR */
+.comprar {
+    background: linear-gradient(45deg,#00cc66,#33ff99);
+}
+
+/* PAGOS */
+.pagos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.pago {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.pago:hover {
+    transform: scale(1.1);
+    background: #4da6ff;
+    color: white;
+}
+
+/* ESTRELLAS */
+.estrellas {
+    color: gold;
+}
+
+/* CARRITO */
+#carrito {
+    background: rgba(255,255,255,0.6);
+    border-radius: 15px;
+}
+
+/* FLOAT */
+.floating {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #4da6ff;
+    color: white;
+    font-size: 25px;
+    padding: 15px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+    background: white;
+    width: 300px;
+    margin: 10% auto;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.cerrar {
+    float: right;
+    cursor: pointer;
+}
